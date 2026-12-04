@@ -4,7 +4,7 @@
 
 🏆 2026 SNU TEIC AIED Challenge (EduApp 개발 대회) **2위** · 1인 개발
 
-🔗 **바로 해보기:** [체험 모드](https://sungmin3121.github.io/TEIC-AIED-grammar-sos/?demo=1) · [선생님 화면](https://sungmin3121.github.io/TEIC-AIED-grammar-sos/?teacher=1)
+🔗 **바로 해보기:** [체험 모드](https://sungmin3121.github.io/TEIC-AIED-grammar-sos/?demo=1) (학생 미션과 선생님 화면을 기기 한 대로 둘러볼 수 있어요)
 
 | 시작 화면 | 교사 대시보드 |
 |---|---|
