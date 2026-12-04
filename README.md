@@ -6,13 +6,15 @@
 
 🔗 **바로 해보기:** [체험 모드](https://sungmin3121.github.io/TEIC-AIED-grammar-sos/?demo=1) · [선생님 화면](https://sungmin3121.github.io/TEIC-AIED-grammar-sos/?teacher=1)
 
-<!-- TODO: 게임 화면 스크린샷 1~2장 (학생 화면 + 교사 대시보드) -->
+| 시작 화면 | 교사 대시보드 |
+|---|---|
+| ![시작 화면](assets/screenshots/home.png) | ![교사 대시보드](assets/screenshots/teacher-dashboard.png) |
 
 ---
 
 ## 왜 만들었나
 
-교생 실습 때 '의문사 + to부정사' 수업용으로 만든 서바이벌 게임([sos-survival](https://github.com/sungmin3121/sos-survival))이 반응이 좋았는데, 문제를 전부 손으로 만들어야 해서 다른 단원에는 다시 쓰기 어려웠습니다.
+교생 실습 때 '의문사 + to부정사' 수업용으로 만든 서바이벌 게임이 반응이 좋았는데, 문제를 전부 손으로 만들어야 해서 다른 단원에는 다시 쓰기 어려웠습니다.
 그래서 **선생님이 문법 항목만 넣으면 AI가 미션 문항을 만들어 주고, 학생 작문에는 AI 피드백을 주는 도구**로 다시 만들었습니다.
 
 ## 주요 기능
